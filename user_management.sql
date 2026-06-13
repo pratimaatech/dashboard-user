@@ -1,7 +1,6 @@
 -- phpMyAdmin SQL Dump
 -- version 5.2.1
 -- https://www.phpmyadmin.net/
-D:\xampp\htdocs\user-management\user_management.sql
 --
 -- Host: 127.0.0.1
 -- Generation Time: Jun 06, 2026 at 02:27 PM
